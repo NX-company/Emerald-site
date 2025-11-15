@@ -1,0 +1,29 @@
+{
+  "name": "emerald-furniture",
+  "version": "1.0.0",
+  "description": "EMERALD - Премиальная корпусная мебель из натурального шпона",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "furniture",
+    "premium",
+    "veneer",
+    "cabinet",
+    "modern",
+    "interior",
+    "emerald"
+  ],
+  "author": "EMERALD",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EMERALD - премиальная корпусная мебель из натурального шпона. Современный дизайн, европейское качество, индивидуальные проекты.">
+    <title>Премиальная мебель из натурального шпона | EMERALD</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- Navigation Menu -->
+                <ul class="nav-menu">
+                    <li><a href="#products">Продукция</a></li>
+                    <li><a href="#gallery">Галерея</a></li>
+                </ul>
+
+                <!-- Logo -->
+                <div class="logo">
+                    <a href="/">EMERALD</a>
+                </div>
+
+                <!-- Right Navigation -->
+                <ul class="nav-menu nav-menu-right">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+
+                <!-- Microwidgets -->
+                <div class="nav-icons">
+                    <div class="icon-btn-wrapper">
+                        <button class="icon-btn phone-btn" aria-label="Телефон">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M18.3 14.9C17.8 14.4 17.2 14 16.5 13.7C15.8 13.4 15.1 13.2 14.3 13.2C13.5 13.2 12.8 13.4 12.1 13.7C11.4 14 10.8 14.4 10.3 14.9L9.4 15.8C7.9 15.1 6.6 14.1 5.5 12.9C4.3 11.7 3.3 10.4 2.6 8.9L3.5 8C4 7.5 4.4 6.9 4.7 6.2C5 5.5 5.2 4.8 5.2 4C5.2 3.2 5 2.5 4.7 1.8C4.4 1.1 4 0.5 3.5 0L2 0C1.5 0 1 0.2 0.6 0.6C0.2 1 0 1.5 0 2C0 3.8 0.5 5.5 1.4 7.1C2.3 8.7 3.5 10.1 5 11.6C6.5 13.1 7.9 14.3 9.5 15.2C11.1 16.1 12.8 16.6 14.6 16.6C15.1 16.6 15.6 16.4 16 16C16.4 15.6 16.6 15.1 16.6 14.6V13.1C16.1 13.6 15.5 14 14.8 14.3C14.1 14.6 13.4 14.8 12.6 14.8L18.3 14.9Z" fill="currentColor"/>
+                            </svg>
+                        </button>
+                        <span class="tooltip">+7 (800) 555-35-35</span>
+                    </div>
+                    <div class="icon-btn-wrapper">
+                        <button class="icon-btn email-btn" aria-label="Email">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M2 5L10 10L18 5M2 5V15C2 15.5304 2.21071 16.0391 2.58579 16.4142C2.96086 16.7893 3.46957 17 4 17H16C16.5304 17 17.0391 16.7893 17.4142 16.4142C17.7893 16.0391 18 15.5304 18 15V5M2 5C2 4.46957 2.21071 3.96086 2.58579 3.58579C2.96086 3.21071 3.46957 3 4 3H16C16.5304 3 17.0391 3.21071 17.4142 3.58579C17.7893 3.96086 18 4.46957 18 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <span class="tooltip">info@emerald.ru</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-video-container">
+            <video class="hero-video hero-video-1 active" muted playsinline>
+                <source src="assets/videos/emerald-hero-bedroom-1763200606102.mp4" type="video/mp4">
+            </video>
+            <video class="hero-video hero-video-2" muted playsinline>
+                <source src="assets/videos/emerald-hero-kitchen-1763200749091.mp4" type="video/mp4">
+            </video>
+            <video class="hero-video hero-video-3" muted playsinline>
+                <source src="assets/videos/emerald-hero-wardrobe-1763201929676.mp4" type="video/mp4">
+            </video>
+            <img src="assets/images/emerald-hero-wardrobe-1763112113556.jpg" alt="Гардеробная премиум-класса" class="hero-fallback">
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">Мебель на заказ<br>по индивидуальному дизайну</h2>
+                <p class="hero-subtitle">Премиум качество и эксклюзивность в каждой детали</p>
+                <a href="#products" class="btn btn-primary">Смотреть коллекцию</a>
+            </div>
+            <button class="scroll-down" aria-label="Прокрутить вниз">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 5V19M12 19L6 13M12 19L18 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <h1>EMERALD – ПРЕМИАЛЬНАЯ КОРПУСНАЯ МЕБЕЛЬ</h1>
+                <p>EMERALD создает эксклюзивную корпусную мебель из натурального шпона премиум-класса. Мы сочетаем элегантный современный дизайн с высочайшим качеством материалов и европейской фурнитурой, создавая мебель, которая преобразит ваш интерьер.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="products">
+        <div class="container-full">
+            <div class="categories-slider">
+                <div class="category-item">
+                    <a href="#kitchens">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-kitchens-1763112122070.jpg" alt="Кухни">
+                        </div>
+                        <h3>КУХНИ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#living">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-living-1763112141251.jpg" alt="Гостиные">
+                        </div>
+                        <h3>ГОСТИНЫЕ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#office">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-office-1763112150713.jpg" alt="Кабинеты">
+                        </div>
+                        <h3>КАБИНЕТЫ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#hallway">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-hallway-1763112160138.jpg" alt="Прихожие">
+                        </div>
+                        <h3>ПРИХОЖИЕ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#bedroom">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-bedroom-1763112170273.jpg" alt="Спальни">
+                        </div>
+                        <h3>СПАЛЬНИ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#kids">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-kids-1763112701052.jpg" alt="Детские">
+                        </div>
+                        <h3>ДЕТСКИЕ</h3>
+                    </a>
+                </div>
+
+                <div class="category-item">
+                    <a href="#doors">
+                        <div class="category-image">
+                            <img src="assets/images/emerald-category-doors-1763203434456.jpg" alt="Межкомнатные двери">
+                        </div>
+                        <h3>ДВЕРИ</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="gallery-content">
+                <h2>НАШИ РАБОТЫ</h2>
+                <p>Эксклюзивные интерьеры, созданные нашей командой мастеров. Каждый проект отражает уникальность видения клиента и мастерство наших специалистов.</p>
+            </div>
+
+            <div class="gallery-slider">
+                <!-- Слайд 1 -->
+                <div class="gallery-slide active">
+                    <img src="assets/images/portfolio/407040b6-47ba-4a67-acb6-34263334950e.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/d356e579-b181-4322-a56a-2b1c05a3c7e7.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/2dde4024-05f0-4f7e-b6a6-1c60b62dac08.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 2 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/76a8cd13-08bd-4bb8-b81a-802932f6b6c3.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/2c76b73d-3ad9-46f6-b40e-8f9f78278825.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/036d223b-ae01-4022-a048-b194c4fe32c6.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 3 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_1030.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_1029.JPG" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_0633.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 4 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_0632.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/36C5DBA1-A17F-4674-BA28-EC99CCFD7BD8.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/D5752A8D-15E2-4329-B90D-F640B5F5D494.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 5 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/364800B1-0EBB-4B2B-BA77-C21F4F568F5B.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_3519.JPG" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_3518.JPG" alt="Проект">
+                </div>
+                <!-- Слайд 6 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_3517.JPG" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_3474.JPG" alt="Проект">
+                    <img src="assets/images/portfolio/7B8261F1-2D62-40E3-A239-A368196A7221.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 7 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/FECD83A7-2D55-4729-AA3A-1DB2B82EB042.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/F76C60CF-4390-447A-9E93-E5D0DCE49903.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9761.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 8 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/3R5A9718.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9639.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9625.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 9 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/3R5A9566.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9506.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9482.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 10 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/3R5A9460.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9787.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9533.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 11 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/3655DSCF5789.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_9711.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_9705.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 12 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_9703.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/3R5A9819.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1147DSCF7228.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 13 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/1146DSCF7223.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1145DSCF7222.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1144DSCF7220.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 14 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/1143DSCF7218.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1141DSCF7214.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1140DSCF7213.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 15 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/1139DSCF7212.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1132DSCF7199.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/1127DSCF7182.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 16 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_20220708_115512.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0643.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0656.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 17 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/DSCF0630.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0667.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0771.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 18 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/DSCF0759.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0691.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0636.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 19 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/DSCF0593.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/DSCF0604.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_20220511_141949.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 20 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_20220511_141405.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_20220511_124726.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_20220511_124714.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 21 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG-20220405-WA0038.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG-20220405-WA0039.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_20220211_110809.jpg" alt="Проект">
+                </div>
+                <!-- Слайд 22 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/IMG_20220211_110801~2.jpg" alt="Проект">
+                    <img src="assets/images/portfolio/CB739FC4-DF72-4683-8B3A-DCE4EC727B8F.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0789.jpeg" alt="Проект">
+                </div>
+                <!-- Слайд 23 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/_NAT0774.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0780-Edit.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0654.jpeg" alt="Проект">
+                </div>
+                <!-- Слайд 24 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/_NAT0588-Edit.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0585.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0579.jpeg" alt="Проект">
+                </div>
+                <!-- Слайд 25 -->
+                <div class="gallery-slide">
+                    <img src="assets/images/portfolio/_NAT0476.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/_NAT0473.jpeg" alt="Проект">
+                    <img src="assets/images/portfolio/IMG_20220708_115512.jpg" alt="Проект">
+                </div>
+            </div>
+
+            <div class="gallery-controls">
+                <button class="gallery-btn gallery-btn-prev" aria-label="Предыдущая работа">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M15 19L8 12L15 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <button class="gallery-btn gallery-btn-next" aria-label="Следующая работа">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <!-- Footer Intro -->
+            <div class="footer-intro">
+                <h2>Поделитесь с нами своим проектом</h2>
+                <p>Воплотим вашу мечту об идеальном интерьере в реальность с мебелью премиум-класса</p>
+            </div>
+
+            <div class="footer-content">
+                <!-- Contacts -->
+                <div class="footer-section">
+                    <div class="footer-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2zm0 26c-6.627 0-12-5.373-12-12s5.373-12 12-12 12 5.373 12 12-5.373 12-12 12z" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M16 6v10l7 4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>НАШИ КОНТАКТЫ</h3>
+                    <p><strong>Адрес:</strong> Москва, ул. Мебельная, 10</p>
+                    <p><strong>Телефон:</strong> <a href="tel:+78005553535">+7 (800) 555-35-35</a></p>
+                    <p><strong>Email:</strong> <a href="mailto:info@emerald.ru">info@emerald.ru</a></p>
+                </div>
+
+                <!-- Social Networks -->
+                <div class="footer-section">
+                    <div class="footer-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 2C8.268 2 2 8.268 2 16s6.268 14 14 14 14-6.268 14-14S23.732 2 16 2z" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>МЕССЕНДЖЕРЫ</h3>
+                    <p>Свяжитесь с нами удобным способом</p>
+                    <div class="social-links">
+                        <a href="https://t.me/emerald_furniture" class="social-btn telegram" aria-label="Telegram" title="Telegram">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="currentColor">
+                                <path d="M14 0C6.27 0 0 6.27 0 14s6.27 14 14 14 14-6.27 14-14S21.73 0 14 0zm4.62 9.27l-1.75 8.27c-.13.61-.48.76-.98.47l-2.75-2.04-1.33 1.28c-.15.15-.27.27-.55.27l.2-2.86 5.21-4.71c.23-.2-.05-.31-.36-.11l-6.44 4.06-2.78-.87c-.6-.19-.61-.6.13-.89l10.88-4.2c.5-.19.94.12.78.88z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/emerald_furniture" class="social-btn instagram" aria-label="Instagram" title="Instagram">
+                            <svg width="28" height="28" viewBox="0 0 28 28" fill="currentColor">
+                                <path d="M14 0C6.27 0 0 6.27 0 14s6.27 14 14 14 14-6.27 14-14S21.73 0 14 0zm6.86 9.08c.03.49.05 1.46.05 2.91 0 1.45-.02 2.42-.05 2.91h-.01c-.2 3.23-2.59 5.61-5.82 5.81-.49.03-1.46.05-2.93.05s-2.44-.02-2.93-.05c-3.23-.2-5.62-2.58-5.82-5.81 0-.49-.03-1.46-.03-2.91 0-1.45.03-2.42.03-2.91.2-3.23 2.59-5.61 5.82-5.81.49-.03 1.46-.05 2.93-.05s2.44.02 2.93.05c3.23.2 5.62 2.58 5.82 5.81v-.01zm-3.49.84c-.56 0-1.01.45-1.01 1.01s.45 1.01 1.01 1.01 1.01-.45 1.01-1.01-.45-1.01-1.01-1.01zm2.85 7.26c0 1.57-1.28 2.85-2.85 2.85s-2.85-1.28-2.85-2.85 1.28-2.85 2.85-2.85 2.85 1.28 2.85 2.85z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="footer-section">
+                    <div class="footer-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M28 9L16 17L4 9M4 9V23C4 23.5304 4.21071 24.0391 4.58579 24.4142C4.96086 24.7893 5.46957 25 6 25H26C26.5304 25 27.0391 24.7893 27.4142 24.4142C27.7893 24.0391 28 23.5304 28 23V9M4 9C4 8.46957 4.21071 7.96086 4.58579 7.58579C4.96086 7.21071 5.46957 7 6 7H26C26.5304 7 27.0391 7.21071 27.4142 7.58579C27.7893 7.96086 28 8.46957 28 9" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>NEWSLETTER</h3>
+                    <p>Подпишитесь на новости и будьте первыми узнавайте о новых коллекциях</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="E-mail *" required>
+                        <button type="submit" class="btn btn-primary">OK</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <p>&copy; 2025 EMERALD. Все права защищены.</p>
+                <div class="footer-links">
+                    <a href="#privacy">Политика конфиденциальности</a>
+                    <a href="#terms">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
